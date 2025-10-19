@@ -20,7 +20,7 @@
 }
 
 .logo {
-    background-image: url("amazon_logo.png");
+    background-image: url("images/amazon_logo.png");
     background-size: cover;
     height: 50px;
     width: 100%;
@@ -140,7 +140,7 @@ span {
 
 /* hero-section */
 .hero-section {
-    background-image: url("hero.jpg");
+    background-image: url("images/hero.jpg");
     background-size: cover;
     height: 300px;
     display: flex;
@@ -265,7 +265,7 @@ ul a:hover {
 }
 
 .logo2 {
-    background-image: url("amazon_logo2.png");
+    background-image: url("images/amazon_logo2.png");
     background-size: cover;
     height: 50px;
     width: 100px;
